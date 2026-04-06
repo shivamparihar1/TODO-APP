@@ -10,7 +10,7 @@ const connectDB = async(req, res)=>{
     }
     catch(error){
         console.error("error:",error.message);
-        // process.exit(1);
+        // process.exit(1); 
     }
 }
 module.exports = connectDB
